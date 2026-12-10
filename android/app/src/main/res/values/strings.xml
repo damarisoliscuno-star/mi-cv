@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Mi CV</string>
+    <string name="title_activity_main">Mi CV</string>
+    <string name="package_name">pe.edu.vilcanota.cvregistro</string>
+    <string name="custom_url_scheme">pe.edu.vilcanota.cvregistro</string>
+</resources>
