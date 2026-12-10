@@ -1,0 +1,7 @@
+{
+  "appId": "pe.edu.vilcanota.cvregistro",
+  "appName": "Mi CV",
+  "webDir": "www",
+  "android": { "allowMixedContent": false },
+  "server": { "androidScheme": "https" }
+}

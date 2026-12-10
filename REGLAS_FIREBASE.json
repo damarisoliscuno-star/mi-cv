@@ -1,0 +1,8 @@
+{
+  "rules": {
+    "curriculums": {
+      ".read": true,
+      ".write": true
+    }
+  }
+}
